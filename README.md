@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# FabricInspectionForge
+
+Inline computer-vision inspection for textile production that detects and classifies fabric defects, preserves inspection evidence, and tracks quality trends to support consistent manufacturing decisions.
+
+FabricInspectionForge is a provisional working identity; it is not approved or legally cleared.
+
+## Product overview
+
+The concept focuses on textile-specific defect inspection and reviewable quality evidence. It does not claim universal defect coverage or autonomous production control; accountable quality personnel retain authority over classification, material disposition, and process actions.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+Customer validation, defect-detection accuracy, production-line performance, and quality improvement have not been established. Architecture, image acquisition, models, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
